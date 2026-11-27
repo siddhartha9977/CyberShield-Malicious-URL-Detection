@@ -1,0 +1,38 @@
+{
+  "source": "UCI PhiUSIIL Phishing URL (Website), dataset ID 967",
+  "dataset_url": "https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+website",
+  "training_rows": 15996,
+  "testing_rows": 4000,
+  "total_unique_sampled_rows": 19996,
+  "original_label_meaning": "1=legitimate, 0=phishing",
+  "model_label_meaning": "0=legitimate, 1=phishing",
+  "features": [
+    "URL length",
+    "HTTPS present",
+    "IP address host",
+    "@ symbol",
+    "Hyphen count",
+    "Subdomain count",
+    "Suspicious word count",
+    "Digit count",
+    "Special character count",
+    "URL shortener"
+  ],
+  "metrics": {
+    "Accuracy": 0.95725,
+    "Precision": 0.9726098191214471,
+    "Recall": 0.941,
+    "F1-score": 0.9565438373570521
+  },
+  "confusion_matrix_rows_actual_cols_predicted": [
+    [
+      1947,
+      53
+    ],
+    [
+      118,
+      1882
+    ]
+  ],
+  "limitations": "Single dataset random split; URL-only lexical features; not live website verification or calibrated probability."
+}
